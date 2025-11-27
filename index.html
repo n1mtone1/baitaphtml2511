@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Sản phẩm & Người dùng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>1. Quản lý Sản phẩm</h2>
+
+    <form id="productForm">
+        <input type="text" id="productName" placeholder="Tên sản phẩm" required>
+        <input type="number" id="productPrice" placeholder="Giá" required>
+        <button type="submit">Thêm sản phẩm</button>
+    </form>
+
+    <table id="productTable">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Tên</th>
+                <th>Giá</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>2. Quản lý Người dùng</h2>
+
+    <form id="userForm">
+        <input type="text" id="userName" placeholder="Tên người dùng" required>
+        <input type="email" id="userEmail" placeholder="Email" required>
+        <button type="submit">Thêm người dùng</button>
+    </form>
+
+    <table id="userTable">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Tên</th>
+                <th>Email</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
